@@ -1,0 +1,5 @@
+{
+  "options.hm-inventory-key.preferHotbarSwap": "Schnellleistentausch bevorzugen",
+  "options.hm-inventory-key.saveError.title": "Einstellung konnte nicht gespeichert werden",
+  "options.hm-inventory-key.saveError.message": "Die bisherige Einstellung ist weiterhin aktiv. Prüfe, ob Minecraft in den Konfigurationsordner des Profils schreiben kann."
+}

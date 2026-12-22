@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "hm-inventory-key",
+  "version": "${version}",
+  "name": "HM Inventory Key",
+  "description": "Give hotbar shortcuts priority over inventory navigation while hovering a slot.",
+  "icon": "assets/hm-inventory-key/icon.png",
+  "authors": ["Henry Meyer"],
+  "contact": {
+    "homepage": "https://gaming.hmlabs.eu/projects/mods/hm-inventory-key/",
+    "issues": "https://github.com/HMLabs-Gaming/issues/issues"
+  },
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.henrymeyer.hminventorykey.HMInventoryKeyClient"],
+    "modmenu": ["dev.henrymeyer.hminventorykey.config.InventoryKeyModMenu"]
+  },
+  "mixins": ["hm-inventory-key.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4.1",
+    "java": ">=25"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

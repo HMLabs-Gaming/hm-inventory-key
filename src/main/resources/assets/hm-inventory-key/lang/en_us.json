@@ -1,0 +1,5 @@
+{
+  "options.hm-inventory-key.preferHotbarSwap": "Prioritize hotbar swaps",
+  "options.hm-inventory-key.saveError.title": "Could not save setting",
+  "options.hm-inventory-key.saveError.message": "The previous setting is still active. Check that Minecraft can write to the profile's config folder."
+}
