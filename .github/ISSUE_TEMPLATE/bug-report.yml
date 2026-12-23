@@ -1,0 +1,75 @@
+name: "BUG: HM Inventory Key"
+description: "Report a problem or bug with HM Inventory Key."
+title: "[BUG: HM Inventory Key] "
+labels:
+  - "bug"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## HM Inventory Key
+
+        Please check the [project documentation](https://github.com/HMLabs-Gaming/hm-inventory-key) before opening an issue.
+
+  - type: input
+    id: mod-version
+    attributes:
+      label: "Mod Version"
+      placeholder: "e.g. 1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: "Minecraft Version"
+      placeholder: "e.g. 1.21.1"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: loader
+    attributes:
+      label: "Mod Loader"
+      options:
+        - "Fabric"
+        - "Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: issue
+    attributes:
+      label: "What happened?"
+      placeholder: "Describe the issue..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "Steps to Reproduce"
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Logs / Crash Report"
+      description: "Please include the relevant log or crash report."
+      render: text
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Screenshots"
+      description: "Screenshots can be useful for visual or UI-related problems."
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Additional Information"
