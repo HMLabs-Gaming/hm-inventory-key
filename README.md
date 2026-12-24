@@ -1,16 +1,16 @@
 # HM Inventory Key
 
-HM Inventory Key is a client-side Fabric mod for Minecraft Java 26.4.1.
+HM Inventory Key is a client-side Fabric mod for Minecraft Java 26.4.
 It restores mouse-hover hotbar swaps when a hotbar slot is bound to a key
 that vanilla also uses for inventory navigation or selection.
 
 ## Install
 
-1. Create a Minecraft Java 26.4.1 profile with Fabric Loader 0.20.1 or later
+1. Create a Minecraft Java 26.4 profile with Fabric Loader 0.20.1 or later
    and Java 25.
 2. Put the HM Inventory Key JAR in that profile's `mods` folder.
 3. If you want an in-game switch, install [Mod Menu](https://modrinth.com/mod/modmenu)
-   for Minecraft 26.4.1 in the same profile.
+   for Minecraft 26.4 in the same profile.
 
 Fabric API is optional. Only the client needs the mod.
 
@@ -45,7 +45,7 @@ Run `sh ./gradlew build` on macOS or Linux, or `.\gradlew.bat build` on
 Windows, with JDK 25. The mod JAR is in `build/libs/`.
 
 The build uses Fabric Loader 0.20.1 and the Loom 1.20.2 / Gradle 9.9.0
-pair used by HM Scoreboard Toggle for 26.4.1. The original 26.4
+pair used by HM Scoreboard Toggle for 26.4. The original 26.4
 recommendations are in the [Fabric 26.4 update notes](https://fabricmc.net/2026/12/08/264.html).
 
 ## Related Minecraft issues
