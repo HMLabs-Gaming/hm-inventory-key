@@ -1,5 +1,7 @@
 # HM Inventory Key
 
+[![GitHub](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_vector.svg)](https://github.com/HMLabs-Gaming/hm-inventory-key)
+
 HM Inventory Key is a client-side Fabric mod for Minecraft Java 26.4.1.
 It restores mouse-hover hotbar swaps when a hotbar slot is bound to a key
 that vanilla also uses for inventory navigation or selection.
