@@ -1,10 +1,10 @@
-package dev.henrymeyer.hminventorykey.mixin;
+package eu.hmlabs.mods.hminventorykey.mixin;
 
 import java.util.HashSet;
 import java.util.Set;
 
 import com.mojang.blaze3d.platform.InputConstants;
-import dev.henrymeyer.hminventorykey.HMInventoryKeyClient;
+import eu.hmlabs.mods.hminventorykey.HMInventoryKeyClient;
 import net.minecraft.client.KeyboardHandler;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.components.inventory.SlotWidget;

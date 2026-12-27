@@ -1,8 +1,8 @@
-package dev.henrymeyer.hminventorykey.config;
+package eu.hmlabs.mods.hminventorykey.config;
 
 import java.io.IOException;
 
-import dev.henrymeyer.hminventorykey.HMInventoryKeyClient;
+import eu.hmlabs.mods.hminventorykey.HMInventoryKeyClient;
 import net.minecraft.client.gui.components.AbstractCycleButton;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.CycleButton;

@@ -12,8 +12,8 @@
   },
   "environment": "client",
   "entrypoints": {
-    "client": ["dev.henrymeyer.hminventorykey.HMInventoryKeyClient"],
-    "modmenu": ["dev.henrymeyer.hminventorykey.config.InventoryKeyModMenu"]
+    "client": ["eu.hmlabs.mods.hminventorykey.HMInventoryKeyClient"],
+    "modmenu": ["eu.hmlabs.mods.hminventorykey.config.InventoryKeyModMenu"]
   },
   "mixins": ["hm-inventory-key.mixins.json"],
   "depends": {

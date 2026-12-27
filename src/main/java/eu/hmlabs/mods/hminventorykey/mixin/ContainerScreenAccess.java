@@ -1,4 +1,4 @@
-package dev.henrymeyer.hminventorykey.mixin;
+package eu.hmlabs.mods.hminventorykey.mixin;
 
 import net.minecraft.client.gui.components.inventory.SlotWidget;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;

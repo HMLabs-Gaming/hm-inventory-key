@@ -1,4 +1,4 @@
-package dev.henrymeyer.hminventorykey;
+package eu.hmlabs.mods.hminventorykey;
 
 import java.io.IOException;
 import java.nio.file.AtomicMoveNotSupportedException;

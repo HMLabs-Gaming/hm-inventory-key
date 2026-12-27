@@ -1,6 +1,6 @@
 {
   "required": true,
-  "package": "dev.henrymeyer.hminventorykey.mixin",
+  "package": "eu.hmlabs.mods.hminventorykey.mixin",
   "client": ["ContainerScreenAccess", "KeyboardHandlerMixin"],
   "injectors": {
     "defaultRequire": 1

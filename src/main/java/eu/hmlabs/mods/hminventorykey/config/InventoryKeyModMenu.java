@@ -1,4 +1,4 @@
-package dev.henrymeyer.hminventorykey.config;
+package eu.hmlabs.mods.hminventorykey.config;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
 import com.terraformersmc.modmenu.api.ModMenuApi;
